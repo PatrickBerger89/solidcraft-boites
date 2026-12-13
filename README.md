@@ -52,9 +52,7 @@ lèvre vers le haut.
 
 **Langue** : le choix **Langue / Language**, en haut de la fenêtre, met les réglages, les
 messages et les noms des pièces en français ou en anglais. La fenêtre s'ouvre dans la dernière
-langue employée. Une valeur tapée dans une langue passe dans l'autre, sauf si on l'a aussi
-modifiée dans l'autre langue. Un script donne `lang` (`fr` ou `en`) et les clés de cette langue
-(`height`, ou `height_en` en anglais).
+langue employée.
 
 ## English
 
@@ -101,9 +99,7 @@ lid's round hangs in the air when printing.
 
 **Language**: the **Langue / Language** choice at the top of the window puts the settings, the
 messages and the parts' names in French or English. The window opens in the language last
-used. A value typed in one language carries over to the other, unless it was changed there
-too. A script gives `lang` (`fr` or `en`) and that language's keys (`height`, or `height_en`
-in English).
+used.
 
 ## Construire / Building
 
