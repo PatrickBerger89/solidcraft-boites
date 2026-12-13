@@ -15,7 +15,10 @@ ZIP="$TARGET/paquet/boites-$VERSION.zip"
 cargo test --quiet -p boites
 rm -rf "$STAGE" && mkdir -p "$STAGE/icons" "$STAGE/pictures"
 cargo run --quiet -p boites --example boites-manifest > "$STAGE/plugin.json"
-cargo build --release --target wasm32-unknown-unknown -p boites
+# Les chemins des sources de cargo (dans le dossier de l'utilisateur) sont remplacés par « cargo »
+# dans le fichier du plugin, pour qu'il ne montre pas le nom de la session.
+CARGO_DIR=${CARGO_HOME:-$(python -I -c "import os; print(os.path.join(os.path.expanduser('~'), '.cargo'))")}
+RUSTFLAGS="--remap-path-prefix=$CARGO_DIR=cargo" cargo build --release --target wasm32-unknown-unknown -p boites
 wasm-tools component new "$TARGET/wasm32-unknown-unknown/release/boites.wasm" -o "$STAGE/boites.wasm"
 wasm-tools validate "$STAGE/boites.wasm"
 cp plugins/boites/icons/*.svg "$STAGE/icons/"
