@@ -3,7 +3,7 @@
   "id": "boites",
   "name": "Boîtes / Boxes",
   "kind": "plugin",
-  "version": "1.6.2",
+  "version": "1.6.3",
   "licence": "MIT",
   "min_app_version": "0.51.0",
   "summary": "Square, rectangular, round and oval boxes with a push-on or snap-fit lid, a printed hinge and dividers, ready to print.",
@@ -32,7 +32,7 @@
   ],
   "files": [
     {
-      "asset": "boites-1.6.2.zip",
+      "asset": "boites-1.6.3.zip",
       "role": "package"
     },
     {

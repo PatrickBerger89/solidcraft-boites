@@ -269,8 +269,8 @@ fn charniere() {
     let names: Vec<String> = h.args("solid.extrude").iter().map(|a| a["name"].as_str().unwrap().to_string()).collect();
     let pos = |end: &str| names.iter().position(|n| n.ends_with(end)).unwrap_or_else(|| panic!("{end} : {names:?}"));
     // Les charnons impairs à la boîte, les pairs au couvercle, après le dégagement de la lèvre.
-    assert!(names.iter().filter(|n| n.starts_with("Boîte") && n.contains("charnon")).count() == 3);
-    assert!(names.iter().filter(|n| n.starts_with("Couvercle") && n.contains("charnon")).count() == 2);
+    assert!(names.iter().filter(|n| n.starts_with("Boîte") && n.contains("anneau de charnière")).count() == 3);
+    assert!(names.iter().filter(|n| n.starts_with("Couvercle") && n.contains("anneau de charnière")).count() == 2);
     let _ = pos;
     // Le dégagement de la lèvre : le contour avant tourné de 20° vers la lèvre autour de l'axe.
     let rev = h.args("solid.revolve");

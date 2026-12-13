@@ -148,7 +148,7 @@ pub fn fields(l: Lang) -> Vec<Field> {
             .when(snap()),
         flag(k("hinge"), t("Charnière", "Hinge"), false)
             .help(t(
-                "Le couvercle pivote sur l'arrière (un grand côté) et s'arrête un peu au-delà de l'angle droit. L'axe est un bout de filament de 1,75 mm glissé dans les charnons. Boîtes carrées et rectangulaires.",
+                "Le couvercle pivote sur l'arrière (un grand côté) et s'arrête un peu au-delà de l'angle droit. L'axe est un bout de filament de 1,75 mm glissé dans les anneaux de la charnière. Boîtes carrées et rectangulaires.",
                 "The lid pivots on the back (a long side) and stops a little past upright. The pin is a piece of 1.75 mm filament slid through the knuckles. Square and rectangular boxes.",
             ))
             .when(When::NotOff(k("lid"))),
@@ -543,12 +543,12 @@ pub fn plan(p: &Params, l: Lang) -> Result<Plan, Failure> {
         plan.hinge = Some(Hinge::new(hx, hy, r, height, wall, lid.top, lid.lip_height, lid.clearance, fillet, bead).map_err(|why| match why {
             Why::Top => refuse(
                 "lid_top",
-                format!("vaut {} mm : avec la charnière, {} mm au plus (le rayon des charnons)", f(lid.top), f(rk)),
+                format!("vaut {} mm : avec la charnière, {} mm au plus (le rayon des anneaux de la charnière)", f(lid.top), f(rk)),
                 format!("is {} mm: with the hinge, {} mm at most (the knuckles' radius)", e(lid.top), e(rk)),
             ),
             Why::Height(least) => refuse(
                 "height",
-                format!("vaut {} mm : le pied des charnons demande une boîte de {} mm au moins", f(height), f(least)),
+                format!("vaut {} mm : le pied des anneaux de la charnière demande une boîte de {} mm au moins", f(height), f(least)),
                 format!("is {} mm: the knuckles' foot needs a box {} mm high at least", e(height), e(least)),
             ),
             Why::Short(got, least) => refuse(
@@ -1022,7 +1022,7 @@ pub fn build(host: &mut dyn Host, prefs: &mut dyn Prefs, values: &Value) -> Resu
     if let Some(hinge) = &plan.hinge {
         let profile = hinge.box_profile();
         for (i, (x0, x1)) in hinge.box_knuckles().into_iter().enumerate() {
-            let what = format!("{} {}", l.t("charnon", "knuckle"), 2 * i + 1);
+            let what = format!("{} {}", l.t("anneau de charnière", "knuckle"), 2 * i + 1);
             extrude_x(&mut run, &name, &what, x0, &profile, x1 - x0, Op::Join)?;
         }
     }
@@ -1090,7 +1090,7 @@ pub fn build(host: &mut dyn Host, prefs: &mut dyn Prefs, values: &Value) -> Resu
             run.feature("solid.revolve", args)?;
             let profile = hinge.lid_profile();
             for (i, (x0, x1)) in hinge.lid_knuckles().into_iter().enumerate() {
-                let what = format!("{} {}", l.t("charnon", "knuckle"), 2 * i + 2);
+                let what = format!("{} {}", l.t("anneau de charnière", "knuckle"), 2 * i + 2);
                 extrude_x(&mut run, &name, &what, x0, &profile, x1 - x0, Op::Join)?;
             }
         }

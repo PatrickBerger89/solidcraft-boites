@@ -21,13 +21,13 @@ séparées, posées côte à côte comme elles s'impriment.
   l'impression. La paroi doit rester épaisse d'au
   moins 0,8 mm derrière la rainure, sinon le plugin le dit.
 - **Charnière (option, boîtes carrées et rectangulaires)** : le couvercle pivote sur l'arrière
-  (un grand côté). 5 charnons (3 sur une boîte courte), ceux des bouts à la boîte ; leur haut
-  affleure le dessus du couvercle. L'axe est un bout de **filament de 1,75 mm** (trou de 2,1 mm),
-  à couper à la longueur indiquée et à glisser dans les charnons. Une ailette derrière chaque
-  charnon de la boîte arrête le couvercle vers 96°. Le devant de la lèvre est arrondi autour de
+  (un grand côté). La charnière a 5 anneaux (3 sur une boîte courte), ceux des bouts à la boîte ;
+  leur haut affleure le dessus du couvercle. L'axe est un bout de **filament de 1,75 mm** (trou de
+  2,1 mm), à couper à la longueur indiquée et à glisser dans les anneaux de la charnière. Une
+  ailette derrière chaque anneau de la boîte arrête le couvercle vers 96°. Le devant de la lèvre est arrondi autour de
   l'axe pour passer devant la paroi en s'ouvrant. Avec le clip, le bourrelet ne reste que devant :
   il tient le couvercle fermé et se dégage dans les premiers degrés. Le dessus du couvercle fait
-  3 mm au plus. Les charnons s'impriment sans support (dessous à 45°).
+  3 mm au plus. Les anneaux s'impriment sans support (dessous à 45°).
 
 **Congé du haut** : 0,5 mm par défaut, il arrondit l'arête du dessus du couvercle ; sans
 couvercle, le haut de la paroi, dedans et dehors (la moitié de la paroi au plus). 0 pour des arêtes
