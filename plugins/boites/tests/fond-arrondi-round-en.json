@@ -1,0 +1,10 @@
+{
+  "entry": "boite",
+  "description": "fond-arrondi-round-en",
+  "params": {
+    "lang": "en",
+    "shape_en": "round",
+    "scoop_en": true
+  },
+  "expect": {}
+}

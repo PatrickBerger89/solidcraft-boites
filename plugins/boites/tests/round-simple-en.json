@@ -1,0 +1,10 @@
+{
+  "entry": "boite",
+  "description": "round-simple-en",
+  "params": {
+    "lang": "en",
+    "shape_en": "round",
+    "snap_en": false
+  },
+  "expect": {}
+}

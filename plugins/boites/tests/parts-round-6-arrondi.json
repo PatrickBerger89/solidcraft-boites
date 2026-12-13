@@ -1,0 +1,12 @@
+{
+  "entry": "boite",
+  "description": "parts-round-6-arrondi",
+  "params": {
+    "shape": "round",
+    "divide": "grid",
+    "parts": 6,
+    "scoop": true,
+    "scoop_radius": 4
+  },
+  "expect": {}
+}

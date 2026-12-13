@@ -1,0 +1,8 @@
+{
+  "entry": "boite",
+  "description": "glissieres-rect",
+  "params": {
+    "divide": "slots"
+  },
+  "expect": {}
+}

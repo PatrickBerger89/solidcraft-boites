@@ -1,0 +1,10 @@
+{
+  "entry": "boite",
+  "description": "square-clip-en",
+  "params": {
+    "lang": "en",
+    "shape_en": "square",
+    "snap_en": true
+  },
+  "expect": {}
+}

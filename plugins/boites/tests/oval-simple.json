@@ -1,0 +1,9 @@
+{
+  "entry": "boite",
+  "description": "oval-simple",
+  "params": {
+    "shape": "oval",
+    "snap": false
+  },
+  "expect": {}
+}

@@ -1,0 +1,10 @@
+{
+  "entry": "boite",
+  "description": "cases-rect",
+  "params": {
+    "divide": "grid",
+    "cells_x": 3,
+    "cells_y": 2
+  },
+  "expect": {}
+}

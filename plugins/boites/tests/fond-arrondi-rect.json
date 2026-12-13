@@ -1,0 +1,8 @@
+{
+  "entry": "boite",
+  "description": "fond-arrondi-rect",
+  "params": {
+    "scoop": true
+  },
+  "expect": {}
+}

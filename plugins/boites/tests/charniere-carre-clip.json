@@ -1,0 +1,10 @@
+{
+  "entry": "boite",
+  "description": "charniere-carre-clip",
+  "params": {
+    "shape": "square",
+    "snap": true,
+    "hinge": true
+  },
+  "expect": {}
+}

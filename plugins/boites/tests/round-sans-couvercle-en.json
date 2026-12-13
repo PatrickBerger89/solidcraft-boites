@@ -1,0 +1,10 @@
+{
+  "entry": "boite",
+  "description": "round-sans-couvercle-en",
+  "params": {
+    "lang": "en",
+    "shape_en": "round",
+    "lid_en": false
+  },
+  "expect": {}
+}

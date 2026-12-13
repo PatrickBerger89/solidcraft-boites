@@ -1,0 +1,9 @@
+{
+  "entry": "boite",
+  "description": "parts-oval",
+  "params": {
+    "shape": "oval",
+    "divide": "grid"
+  },
+  "expect": {}
+}

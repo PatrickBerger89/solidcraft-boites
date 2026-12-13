@@ -1,0 +1,24 @@
+[package]
+name = "boites"
+version = "1.6.1"
+edition.workspace = true
+license.workspace = true
+description = "Boîtes / Boxes, un plugin SolidCraft : boîtes carrées, rectangulaires, rondes et ovales avec couvercle emboîté, à clipser en option"
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[[example]]
+name = "boites-manifest"
+path = "examples/manifest.rs"
+
+[dependencies]
+omicore.workspace = true
+serde_json.workspace = true
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+wit-bindgen.workspace = true
+
+[dev-dependencies]
+omicore = { workspace = true, features = ["fake"] }

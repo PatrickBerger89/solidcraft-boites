@@ -1,0 +1,10 @@
+{
+  "entry": "boite",
+  "description": "rect-simple-en",
+  "params": {
+    "lang": "en",
+    "shape_en": "rect",
+    "snap_en": false
+  },
+  "expect": {}
+}

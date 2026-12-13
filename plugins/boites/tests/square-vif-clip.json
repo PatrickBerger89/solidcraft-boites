@@ -1,0 +1,10 @@
+{
+  "entry": "boite",
+  "description": "square-vif-clip",
+  "params": {
+    "shape": "square",
+    "corner": 0,
+    "snap": true
+  },
+  "expect": {}
+}

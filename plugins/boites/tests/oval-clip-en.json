@@ -1,0 +1,10 @@
+{
+  "entry": "boite",
+  "description": "oval-clip-en",
+  "params": {
+    "lang": "en",
+    "shape_en": "oval",
+    "snap_en": true
+  },
+  "expect": {}
+}

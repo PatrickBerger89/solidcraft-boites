@@ -1,0 +1,11 @@
+{
+  "entry": "boite",
+  "description": "charniere-separateurs-deux-sens-en",
+  "params": {
+    "lang": "en",
+    "hinge_en": true,
+    "divide_en": "slots",
+    "slot_dir_en": "both"
+  },
+  "expect": {}
+}

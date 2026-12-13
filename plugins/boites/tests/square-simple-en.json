@@ -1,0 +1,10 @@
+{
+  "entry": "boite",
+  "description": "square-simple-en",
+  "params": {
+    "lang": "en",
+    "shape_en": "square",
+    "snap_en": false
+  },
+  "expect": {}
+}

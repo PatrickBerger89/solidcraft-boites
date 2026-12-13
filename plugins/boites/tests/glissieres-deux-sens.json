@@ -1,0 +1,11 @@
+{
+  "entry": "boite",
+  "description": "glissieres-deux-sens",
+  "params": {
+    "divide": "slots",
+    "slot_dir": "both",
+    "slots_across": 3,
+    "slots_along": 1
+  },
+  "expect": {}
+}

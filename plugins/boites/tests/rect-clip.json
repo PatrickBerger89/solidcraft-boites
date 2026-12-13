@@ -1,0 +1,9 @@
+{
+  "entry": "boite",
+  "description": "rect-clip",
+  "params": {
+    "shape": "rect",
+    "snap": true
+  },
+  "expect": {}
+}

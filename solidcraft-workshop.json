@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "id": "boites",
+  "name": "Boîtes / Boxes",
+  "kind": "plugin",
+  "version": "1.6.1",
+  "licence": "MIT",
+  "min_app_version": "0.51.0",
+  "summary": "Square, rectangular, round and oval boxes with a push-on or snap-fit lid, a printed hinge and dividers, ready to print.",
+  "description": "README.md",
+  "category": "organizers",
+  "tags": [
+    "box",
+    "boxes",
+    "lid",
+    "snap-fit",
+    "hinge",
+    "dividers",
+    "storage",
+    "organizer",
+    "3d-printing",
+    "parametric"
+  ],
+  "permissions": [
+    "commands:browser",
+    "commands:component",
+    "commands:document",
+    "commands:occurrence",
+    "commands:plugin",
+    "commands:solid",
+    "commands:timeline"
+  ],
+  "files": [
+    {
+      "asset": "boites-1.6.1.zip",
+      "role": "package"
+    },
+    {
+      "path": "images/couverture.png",
+      "role": "image"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "entry": "boite",
+  "description": "cases-square-vif-arrondi-clip",
+  "params": {
+    "shape": "square",
+    "corner": 0,
+    "divide": "grid",
+    "scoop": true,
+    "scoop_radius": 4,
+    "snap": true
+  },
+  "expect": {}
+}

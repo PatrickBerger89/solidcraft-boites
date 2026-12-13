@@ -1,0 +1,10 @@
+{
+  "entry": "boite",
+  "description": "rect-clip-en",
+  "params": {
+    "lang": "en",
+    "shape_en": "rect",
+    "snap_en": true
+  },
+  "expect": {}
+}

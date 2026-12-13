@@ -1,0 +1,8 @@
+{
+  "entry": "boite",
+  "description": "rect-sans-conge",
+  "params": {
+    "fillet": 0
+  },
+  "expect": {}
+}

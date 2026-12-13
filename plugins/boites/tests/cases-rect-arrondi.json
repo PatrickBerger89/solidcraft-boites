@@ -1,0 +1,11 @@
+{
+  "entry": "boite",
+  "description": "cases-rect-arrondi",
+  "params": {
+    "divide": "grid",
+    "cells_x": 3,
+    "cells_y": 2,
+    "scoop": true
+  },
+  "expect": {}
+}

@@ -1,0 +1,8 @@
+{
+  "entry": "boite",
+  "description": "charniere-rect",
+  "params": {
+    "hinge": true
+  },
+  "expect": {}
+}

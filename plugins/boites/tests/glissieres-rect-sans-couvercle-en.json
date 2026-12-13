@@ -1,0 +1,11 @@
+{
+  "entry": "boite",
+  "description": "glissieres-rect-sans-couvercle-en",
+  "params": {
+    "lang": "en",
+    "divide_en": "slots",
+    "lid_en": false,
+    "slots_across_en": 3
+  },
+  "expect": {}
+}

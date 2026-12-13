@@ -1,0 +1,10 @@
+{
+  "entry": "boite",
+  "description": "charniere-coins-vifs-sans-conge",
+  "params": {
+    "hinge": true,
+    "corner": 0.0,
+    "fillet": 0.0
+  },
+  "expect": {}
+}

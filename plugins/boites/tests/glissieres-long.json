@@ -1,0 +1,10 @@
+{
+  "entry": "boite",
+  "description": "glissieres-long",
+  "params": {
+    "divide": "slots",
+    "slot_dir": "along",
+    "slots_along": 2
+  },
+  "expect": {}
+}

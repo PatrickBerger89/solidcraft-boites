@@ -1,0 +1,13 @@
+{
+  "entry": "boite",
+  "description": "glissieres-deux-sens-carre-clip",
+  "params": {
+    "shape": "square",
+    "snap": true,
+    "divide": "slots",
+    "slot_dir": "both",
+    "slots_across": 2,
+    "slots_along": 2
+  },
+  "expect": {}
+}
