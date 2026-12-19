@@ -38,7 +38,7 @@ pub const META: omicore::manifest::Meta = omicore::manifest::Meta {
     version: env!("CARGO_PKG_VERSION"),
     description: "Boîtes carrées, rectangulaires, rondes et ovales avec couvercle emboîté, à clipser en option. / Square, rectangular, round and oval boxes with a push-on lid, snap-fit as an option.",
     min_host_version: "0.51.0",
-    updates: "",
+    updates: "PatrickBerger89/solidcraft-boites",
     group_icon,
 };
 
@@ -52,13 +52,12 @@ pub trait Prefs {
     fn set(&mut self, key: &str, value: Value);
 }
 
-/// Le `plugin.json` du plugin, écrit à partir du formulaire : sans dépôt de mises à jour, avec le
+/// Le `plugin.json` du plugin, écrit à partir du formulaire : avec son dépôt de mises à jour, avec le
 /// réglage par utilisateur.
 pub fn plugin_json() -> String {
     let text = omicore::manifest::manifest(&META, &[boite::entry()], &COMMANDS, true);
     let mut json: Value = serde_json::from_str(&text).expect("manifeste JSON");
     if let Some(map) = json.as_object_mut() {
-        map.shift_remove("updates");
         if let Some(caps) = map.get_mut("capabilities").and_then(Value::as_array_mut) {
             caps.push(Value::from("user-storage@0.1"));
         }

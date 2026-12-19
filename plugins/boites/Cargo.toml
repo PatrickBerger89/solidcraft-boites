@@ -1,6 +1,6 @@
 [package]
 name = "boites"
-version = "1.6.3"
+version = "1.6.4"
 edition.workspace = true
 license.workspace = true
 description = "Boîtes / Boxes, un plugin SolidCraft : boîtes carrées, rectangulaires, rondes et ovales avec couvercle emboîté, à clipser en option"

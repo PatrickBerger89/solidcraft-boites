@@ -181,7 +181,7 @@ fn manifeste() {
     assert!(text.len() < 64 * 1024, "{}", text.len());
     let m: Value = serde_json::from_str(&text).unwrap();
     assert_eq!(m["id"], "boites");
-    assert!(m.get("updates").is_none());
+    assert_eq!(m["updates"], serde_json::json!({"github": "PatrickBerger89/solidcraft-boites"}));
     let caps: Vec<&str> = m["capabilities"].as_array().unwrap().iter().filter_map(Value::as_str).collect();
     assert!(caps.contains(&"dialog@0.1") && caps.contains(&"user-storage@0.1"), "{caps:?}");
 }
